@@ -2306,7 +2306,7 @@ _MINI_CLAN_JOIN_API = "https://get-login-data-zx-omega.vercel.app/join"
 _MINI_LANG_MAP = {"BD": "bn", "IND": "hi"}
 _MINI_ALIASES  = {"BD": ["BD"], "IND": ["IND", "IN"]}
 
-_MINI_AUTO_BIO     = "[b][c][ff0033]𝙹𝚘𝚒𝚗 𝙵𝚛𝚎𝚎 𝙻𝚒𝚔𝚎 𝙶𝚛𝚘𝚞𝚙 [ffffff]https://t.me/free_fire_like_gp"
+_MINI_AUTO_BIO     = "[ff0033]𝙹𝚘𝚒𝚗 𝙵𝚛𝚎𝚎 𝙻𝚒𝚔𝚎 𝙶𝚛𝚘𝚞𝚙 https://t.me/free_fire_like_gp"
 _MINI_SKILL_HOMOR  = 5506
 _MINI_CLAIM_AVATAR = bytes.fromhex("27 D2 78 C5 57 91 4A 29 99 12 90 FC 2D C8 F6 D2")
 _MINI_CHOOSE_PIC   = bytes.fromhex("9B B7 A3 17 CD 23 52 54 FE D7 1E C2 EB A1 E7 18")
